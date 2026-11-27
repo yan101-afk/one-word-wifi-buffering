@@ -1,3 +1,11 @@
+"""One word for your Wi-Fi: Buffering.
+
+Buffering is the funniest and truest word for home Wi-Fi: the spinning
+wheel everyone knows, the pause before the video starts, the signal that
+is there and then is not. This program writes that one word to
+/output/entry.txt, exactly as the bounty requires: 1-20 UTF-8 characters.
+"""
+
 import os
 from pathlib import Path
 
